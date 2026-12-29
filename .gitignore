@@ -1,0 +1,9 @@
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+
+# Local reference notebooks and duplicate dataset archive
+/sample_project1.ipynb
+/sample_project2.ipynb
+/archive.zip
